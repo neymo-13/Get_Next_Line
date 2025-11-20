@@ -1,0 +1,3 @@
+First line from file2
+Second line from file2
+Third line from file2
